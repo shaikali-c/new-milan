@@ -176,7 +176,7 @@ export function Hero() {
                   loading="lazy"
                 />
               </div>
-              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center bg-neutral-800">
+              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center bg-neutral-800 z-100">
                 <p className="text-[11px] font-bold text-cream">
                   Latte & Macha
                 </p>
@@ -199,7 +199,7 @@ export function Hero() {
                   loading="lazy"
                 />
               </div>
-              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center">
+              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center z-100">
                 <p className="text-[11px] font-bold text-cream">
                   Fresh Bakes & Snacks 🥐
                 </p>
