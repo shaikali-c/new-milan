@@ -168,18 +168,14 @@ export function Hero() {
               transition={{ duration: 0.9, delay: 0.6, ease }}
               className={`absolute -right-4 -top-6 w-36 sm:-right-8 sm:w-44 ${reduce ? "" : "animate-float-slow"}`}
             >
-              <div className="overflow-hidden rounded-3xl border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.45)] bg-neutral-400/90">
-                <img
-                  src={img2}
-                  alt="Fresh green smoothie with mint"
-                  className="h-40 w-full object-cover sm:h-48"
-                  loading="lazy"
-                />
-              </div>
-              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center bg-neutral-800 z-100">
-                <p className="text-[11px] font-bold text-cream">
-                  Latte & Macha
-                </p>
+              <div className="overflow-hidden rounded-3xl">
+                <img src={img2} className="h-40 w-full object-cover" />
+
+                <div className="absolute -bottom-3 left-3 right-3 rounded-xl glass-strong bg-neutral-800 px-3 py-2 text-center">
+                  <p className="text-[11px] font-bold text-cream">
+                    Latte & Matcha
+                  </p>
+                </div>
               </div>
             </motion.div>
 
@@ -191,7 +187,7 @@ export function Hero() {
               className={`absolute -bottom-8 -left-4 w-40 sm:-left-10 sm:w-52 ${reduce ? "" : "animate-float-slow"}`}
               style={{ animationDelay: "1.4s" }}
             >
-              <div className="overflow-hidden rounded-3xl border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.45)] bg-neutral-400/50">
+              <div className="overflow-hidden rounded-3xl">
                 <img
                   src={img4}
                   alt="Croissant served with iced coffee"
@@ -199,7 +195,7 @@ export function Hero() {
                   loading="lazy"
                 />
               </div>
-              <div className="mx-3 -mt-5 rounded-xl glass-strong px-3 py-2 text-center z-100">
+              <div className="absolute -bottom-3 left-3 right-3 rounded-xl glass-strong bg-neutral-800 px-3 py-2 text-center">
                 <p className="text-[11px] font-bold text-cream">
                   Fresh Bakes & Snacks 🥐
                 </p>
