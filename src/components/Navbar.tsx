@@ -31,19 +31,24 @@ export function Navbar() {
     >
       <div
         className={cn(
-          "mx-auto flex max-w-7xl items-center justify-between px-4 transition-all duration-500 sm:px-6",
-          scrolled ? "mt-3" : "mt-0"
+          "mx-auto flex w-full max-w-7xl items-center justify-between px-4 transition-all duration-500 sm:px-6",
+          scrolled ? "mt-3" : "mt-0",
         )}
       >
         <div
           className={cn(
             "flex w-full items-center justify-between rounded-2xl px-4 py-3 transition-all duration-500 sm:px-6",
-            scrolled ? "glass-strong shadow-[0_8px_40px_rgba(0,0,0,0.35)]" : "bg-transparent border border-transparent"
+            scrolled
+              ? "glass-strong shadow-[0_8px_40px_rgba(0,0,0,0.35)]"
+              : "border border-transparent",
           )}
         >
           <Logo compact />
 
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
+          <nav
+            className="hidden items-center gap-1 lg:flex"
+            aria-label="Primary"
+          >
             {links.map((l) => (
               <a
                 key={l.href}
@@ -61,7 +66,9 @@ export function Navbar() {
               className="group hidden items-center gap-2 rounded-full bg-gold-500 px-5 py-2.5 text-sm font-bold text-forest-950 shadow-[0_4px_24px_rgba(242,194,48,0.35)] transition-all duration-300 hover:bg-gold-400 hover:shadow-[0_6px_32px_rgba(242,194,48,0.5)] hover:-translate-y-0.5 sm:inline-flex"
             >
               Visit Us
-              <span className="transition-transform duration-300 group-hover:translate-x-0.5">→</span>
+              <span className="transition-transform duration-300 group-hover:translate-x-0.5">
+                →
+              </span>
             </a>
             <button
               onClick={() => setOpen((v) => !v)}
@@ -70,9 +77,24 @@ export function Navbar() {
               className="flex h-10 w-10 items-center justify-center rounded-xl glass text-cream lg:hidden"
             >
               <div className="space-y-1.5">
-                <span className={cn("block h-0.5 w-5 bg-current transition-all duration-300", open && "translate-y-2 rotate-45")} />
-                <span className={cn("block h-0.5 w-5 bg-current transition-all duration-300", open && "opacity-0")} />
-                <span className={cn("block h-0.5 w-5 bg-current transition-all duration-300", open && "-translate-y-2 -rotate-45")} />
+                <span
+                  className={cn(
+                    "block h-0.5 w-5 bg-current transition-all duration-300",
+                    open && "translate-y-2 rotate-45",
+                  )}
+                />
+                <span
+                  className={cn(
+                    "block h-0.5 w-5 bg-current transition-all duration-300",
+                    open && "opacity-0",
+                  )}
+                />
+                <span
+                  className={cn(
+                    "block h-0.5 w-5 bg-current transition-all duration-300",
+                    open && "-translate-y-2 -rotate-45",
+                  )}
+                />
               </div>
             </button>
           </div>

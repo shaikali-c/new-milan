@@ -30,13 +30,17 @@ const features = [
 export function Features() {
   return (
     <section id="features" className="relative py-24 sm:py-28">
-      <div aria-hidden className="pointer-events-none absolute left-1/2 top-0 h-72 w-[700px] -translate-x-1/2 rounded-full bg-forest-600/25 blur-[120px]" />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute left-1/2 top-0 h-72 max-w-[700px] -translate-x-1/2 rounded-full bg-forest-600/25 blur-[120px]"
+      />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="One stop. Four cravings."
           title={
             <>
-              Everything fresh, <em className="gold-text not-italic">all in one place</em>
+              Everything fresh,{" "}
+              <em className="gold-text not-italic">all in one place</em>
             </>
           }
           sub="Why make four stops when New Milan does it all? Morning coffee, midday juice, evening snacks, and the grocery run in between."
@@ -53,8 +57,12 @@ export function Features() {
                 <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-forest-800 text-3xl ring-1 ring-white/10 transition-all duration-500 group-hover:scale-110 group-hover:rotate-6 group-hover:ring-gold-500/40">
                   {f.icon}
                 </span>
-                <h3 className="mt-5 font-display text-xl font-semibold text-cream">{f.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-cream-dim">{f.text}</p>
+                <h3 className="mt-5 font-display text-xl font-semibold text-cream">
+                  {f.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-cream-dim">
+                  {f.text}
+                </p>
                 <span className="mt-5 inline-block h-px w-8 bg-gold-500/50 transition-all duration-500 group-hover:w-16 group-hover:bg-gold-400" />
               </article>
             </StaggerItem>
